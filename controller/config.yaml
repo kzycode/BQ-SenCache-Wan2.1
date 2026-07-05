@@ -1,0 +1,6 @@
+max_cache_streak: 3
+early_ratio: 0.2
+late_ratio: 0.2
+target_speedup: 1.25
+conservative_threshold_scale: 0.8
+aggressive_threshold_scale: 1.15
